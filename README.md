@@ -5,3 +5,6 @@ mozes tu pisat aj bez hestageov!?
 
 
 mnivdgsczdgdvhioghsx
+
+ahoj, líbí se mi tvůj styl dělání komentářů 
+   -Simča
